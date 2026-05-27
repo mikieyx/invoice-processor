@@ -1,0 +1,20 @@
+{
+  "source_file": "SBS_Duplicate_2024_Q4_0789.pdf",
+  "vendor_name": "Superior Building Services LLC",
+  "invoice_number": "SBS/2024/Q4/0789",
+  "invoice_date": "2024-12-14",
+  "due_date": "2025-01-13",
+  "property_name": "Cedar Ridge HOA",
+  "property_source": "manifest_hint",
+  "line_items": [
+    {"description": "Quarterly HVAC Maintenance", "amount": 3890.00}
+  ],
+  "total_amount_raw": "$3,890.00",
+  "total_amount_usd": 3890.00,
+  "currency_detected": "USD",
+  "language_detected": "en",
+  "inferred_service_category": "building_maintenance",
+  "extraction_confidence": "high",
+  "low_text_pdf": false,
+  "notes": "Duplicate copy received from vendor AP mailbox."
+}

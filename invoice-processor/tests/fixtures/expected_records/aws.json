@@ -1,0 +1,15 @@
+{
+  "source_file": "AmazonWebServices.pdf",
+  "vendor_name": "Amazon Web Services",
+  "invoice_number": "42183017",
+  "invoice_date": "2014-08-03",
+  "due_date": "2014-08-03",
+  "property": "Cedar Ridge HOA",
+  "service_category": "software",
+  "gl_code": "6500",
+  "total_amount_usd": 4.11,
+  "status": "approve",
+  "requires_board_approval": false,
+  "flags": [],
+  "notes": ""
+}

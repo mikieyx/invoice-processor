@@ -1,0 +1,15 @@
+{
+  "source_file": "SBS_Duplicate_2024_Q4_0789.pdf",
+  "vendor_name": "Superior Building Services LLC",
+  "invoice_number": "SBS/2024/Q4/0789",
+  "invoice_date": "2024-12-14",
+  "due_date": "2025-01-13",
+  "property": "Cedar Ridge HOA",
+  "service_category": "building_maintenance",
+  "gl_code": "6300",
+  "total_amount_usd": 3890.00,
+  "status": "reject",
+  "requires_board_approval": false,
+  "flags": ["duplicate"],
+  "notes": "Duplicate of Superior Building Services LLC / SBS/2024/Q4/0789"
+}

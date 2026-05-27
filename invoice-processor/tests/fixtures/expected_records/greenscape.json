@@ -1,0 +1,15 @@
+{
+  "source_file": "GreenScape_Missing_Property_GS_55244.pdf",
+  "vendor_name": "GreenScape HOA Services",
+  "invoice_number": "GS-55244",
+  "invoice_date": "2026-05-18",
+  "due_date": "2026-06-17",
+  "property": null,
+  "service_category": "landscaping",
+  "gl_code": "6100",
+  "total_amount_usd": 1125.00,
+  "status": "needs_review",
+  "requires_board_approval": false,
+  "flags": ["property_undetermined"],
+  "notes": ""
+}

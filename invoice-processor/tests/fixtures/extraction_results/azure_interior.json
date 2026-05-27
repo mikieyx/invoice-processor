@@ -1,0 +1,23 @@
+{
+  "source_file": "AzureInterior.pdf",
+  "vendor_name": "Azure Interior",
+  "invoice_number": "INV/2023/03/0008",
+  "invoice_date": "2023-03-20",
+  "due_date": "2023-04-04",
+  "property_name": "Parkside Commons HOA",
+  "property_source": "manifest_hint",
+  "line_items": [
+    {"description": "Beeswax XL", "amount": 42.00},
+    {"description": "Office Chair", "amount": 70.00},
+    {"description": "Olive Oil", "amount": 0.90},
+    {"description": "Luxury Truffles", "amount": 150.00}
+  ],
+  "total_amount_raw": "$279.84",
+  "total_amount_usd": 279.84,
+  "currency_detected": "USD",
+  "language_detected": "en",
+  "inferred_service_category": "building_maintenance",
+  "extraction_confidence": "high",
+  "low_text_pdf": false,
+  "notes": "Line items include non-standard supplies (beeswax, olive oil, truffles, office chair); category inferred as building_maintenance based on vendor and manifest context."
+}

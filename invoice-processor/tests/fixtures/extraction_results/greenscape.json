@@ -1,0 +1,20 @@
+{
+  "source_file": "GreenScape_Missing_Property_GS_55244.pdf",
+  "vendor_name": "GreenScape HOA Services",
+  "invoice_number": "GS-55244",
+  "invoice_date": "2026-05-18",
+  "due_date": "2026-06-17",
+  "property_name": null,
+  "property_source": null,
+  "line_items": [
+    {"description": "Monthly landscape maintenance", "amount": 1125.00}
+  ],
+  "total_amount_raw": "$1,125.00",
+  "total_amount_usd": 1125.00,
+  "currency_detected": "USD",
+  "language_detected": "en",
+  "inferred_service_category": "landscaping",
+  "extraction_confidence": "high",
+  "low_text_pdf": false,
+  "notes": "No HOA/property name was included on this invoice."
+}

@@ -1,0 +1,23 @@
+{
+  "source_file": "AmazonWebServices.pdf",
+  "vendor_name": "Amazon Web Services, Inc.",
+  "invoice_number": "42183017",
+  "invoice_date": "2014-08-03",
+  "due_date": "2014-08-03",
+  "property_name": "Cedar Ridge HOA",
+  "property_source": "manifest_hint",
+  "line_items": [
+    {"description": "AWS Data Transfer", "amount": 0.01},
+    {"description": "Amazon Elastic Compute Cloud", "amount": 1.87},
+    {"description": "Amazon Glacier", "amount": 2.22},
+    {"description": "Amazon Simple Storage Service", "amount": 0.01}
+  ],
+  "total_amount_raw": "$4.11",
+  "total_amount_usd": 4.11,
+  "currency_detected": "USD",
+  "language_detected": "en",
+  "inferred_service_category": "software",
+  "extraction_confidence": "high",
+  "low_text_pdf": false,
+  "notes": "Bill-to address is iViveLabs Ltd in Hong Kong; property assigned from manifest hint."
+}
